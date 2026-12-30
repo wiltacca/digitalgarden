@@ -399,6 +399,8 @@ In summary, the Word of God is explicitly clear. Salvation begins with a superna
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/JVN7NXqwjro?si=aHho4Z8Md124-DAE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
+<iframe width="560" height="315" src="https://www.youtube.com/embed/F5L3EH_SDcs?si=iNf-E52Qaj24Res6" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 This documentary, *Once Saved, Always Saved?*, provides a critical examination of the doctrine of eternal security, which posits that a person's salvation cannot be lost once they have accepted Christ. Through the perspectives of various scholars, theologians, and religious leaders, the film challenges this view by arguing that it is not supported by the early church's historical teachings or the broader biblical narrative.
 
 **Key arguments presented include:**
