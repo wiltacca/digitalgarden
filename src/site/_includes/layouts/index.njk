@@ -1,6 +1,6 @@
 <!DOCTYPE html>
-<html lang="{{ meta.mainLanguage }}" style="color-scheme: only {{ meta.baseTheme }}">
-  <head><meta name="google-site-verification" content="n3M0XCwPkB6RfRTE84fb-Z65klnlHWlCUZ9VMWjE9rs" />
+<html lang="{{ meta.mainLanguage }}" dir="{{ meta.textDirection }}" style="color-scheme: only {{ meta.baseTheme }}">
+  <head>
     <title>{% if title %}{{ title }}{% else %}{{ page.fileSlug }}{% endif %}</title>
     {%include "components/pageheader.njk"%}
     {% set slotName = "common.head" %}{% include "components/pluginSlot.njk" %}
@@ -12,12 +12,6 @@
       {% include imp %}
     {% endfor %}
   </head>
-  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-PHTHSTKL"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-</script>
   <body class="theme-{{meta.baseTheme}} markdown-preview-view markdown-rendered markdown-preview-section {% if settings.dgShowFileTree !== true %}no-filetree{% endif %} {% if settings.dgHomeLink === true and settings.dgShowFileTree !== true %}has-navbar{% endif %} {{meta.bodyClasses}}">
     {%include "components/notegrowthhistory.njk"%}
     {% set regionName = "navigation" %}
